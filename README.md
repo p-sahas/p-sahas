@@ -19,18 +19,6 @@
 - Data Engineering & Pipelines
 - MLOps & Model Deployment
 
-
-##  I'm currently learning
-- Advanced Deep Learning Techniques
-- LLM Fine-tuning & RLHF
-- Agentic AI Frameworks (LangGraph, LlamaIndex)
-- Vector Databases & RAG Systems
-- Cloud Platforms (AWS, GCP)
-- Docker & Kubernetes
-- Data Pipeline Orchestration (Airflow, Kafka)
-- Mathematics for ML (Linear Algebra, Statistics, Calculus)
-
-
 ##  I'm looking to collaborate on
 - ML & Deep Learning Projects
 - LLM Fine-tuning & RAG Applications
@@ -39,8 +27,6 @@
 - Open Source AI Projects
 - Data Engineering Pipelines
   
-
-
 ##  Tech Stack
 | Category | Tools |
 |---|---|
@@ -49,11 +35,11 @@
 |  API Providers  | OpenRouter, Gemini, Groq |
 |  Databases & Vector Stores | MySQL, PostgreSQL, Supabase, ChromaDB, Qdrant, Weaviate |
 |  Data Science | Pandas, NumPy, Scipy, Matplotlib, Plotly, Altair, Seaborn, Pydantic |
-|  Languages | Python, Java, JavaScript, R, SQL, HTML, CSS |
+|  Languages | Python, C#, Rust, Java, React, JavaScript, R, SQL, HTML, CSS |
 |  Web & API | FastAPI, Streamlit, JavaFX, Postman |
 |  Cloud & DevOps | AWS, GCP, Docker, Kubernetes, Kafka, Airflow, Github Actions |
-|  Tools | VSCode, DataGrip, , IntelliJ IDEA, PyCharm |
-|  Repostories | GitHub, Kaggle, HuggingFace |
+|  Tools | VSCode, Visual Studio, DataGrip, , IntelliJ IDEA, PyCharm |
+|  Repostories | GitHub, TFVC, Kaggle, HuggingFace |
 
 
 #### AI & ML
